@@ -1,11 +1,13 @@
 # Prompt Engineering Playground
 
-A simple tool for testing different prompt styles and AI response variations.
+Experimental system for testing prompt strategies and analyzing LLM behavior.
+
+## Architecture
+- Core prompt engine
+- Service layer for experiments
+- Variant generation and analysis
 
 ## Features
-- Prompt variation generation
-- Testing different response styles
-- AI behavior experimentation
-
-## Purpose
-Helps understand how prompts affect LLM outputs.
+- Multiple prompt styles
+- Structured prompt experiments
+- Variant analysis system
